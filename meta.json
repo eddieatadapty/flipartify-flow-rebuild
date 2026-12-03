@@ -1,0 +1,78 @@
+{
+  "flows": [
+    {
+      "channel": "Apple Ads",
+      "term": "create 2d animation",
+      "headline": "Create 2D animation, easily",
+      "paywall_opens_on": "Make Video, after their traced stick walk plays",
+      "note": "asks “What do you want to animate first?” and traces that template at their level before any price"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "flipaclip: draw 2d animation",
+      "headline": "Draw 2D animation, frame by frame",
+      "paywall_opens_on": "Make Video, after three frames drawn with no ad break",
+      "note": "the paywall reads “Keep drawing. No ad breaks.”"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "flipartify",
+      "headline": "Welcome to FlipArtify",
+      "paywall_opens_on": "Make Video, after they draw the World Cup kick’s last frame",
+      "note": "proof first: 4.4 from 30K ratings and a beginner’s review above the plans"
+    }
+  ],
+  "prices": {
+    "yearly": "$29.99",
+    "weekly": "$4.99",
+    "trial": "3 days (Weekly)",
+    "source": "US App Store listing, In-App Purchases (“FlipArtify Super Premium”, “Weekly Trial”); 799.000đ and 129.000đ on the Vietnamese listing and paywall"
+  },
+  "today": {
+    "text": "every install sees three intro slides with an “Ads break”, then “Get Premium”, then a home under a banner ad; Make Video opens “Get Premium” again",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "How much have you animated before?",
+    "What do you want to animate first?",
+    "How do you like to start?",
+    "Pick your first template"
+  ],
+  "paywall": {
+    "headline": "Make it a video",
+    "uses_answers": true
+  },
+  "rebuild": "no ads in the first session, two questions that pick a template at their level, a first animation that plays before any price, and the paywall moved to Make Video",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Let them play a first animation before any price",
+      "screen": "First animation",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 2,
+      "title": "Take the ads out of the first session",
+      "screen": "Arrive",
+      "outcome": "CR +5–10%"
+    },
+    {
+      "n": 3,
+      "title": "Ask their level, then open a template that fits",
+      "screen": "Your level",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 4,
+      "title": "Open the paywall on Make Video, and sell no ads",
+      "screen": "Paywall",
+      "outcome": "CR +10–15%"
+    },
+    {
+      "n": 5,
+      "title": "Make the yearly saving impossible to miss",
+      "screen": "Paywall",
+      "outcome": "CR +5–15% · ARPU +10–15%"
+    }
+  ]
+}
